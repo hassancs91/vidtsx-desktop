@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **VidTSX Desktop has been replaced by [VidTSX Studio](https://github.com/hassancs91/VidTSX-STUDIO).**
+> This repo is no longer updated. Download the new app from the
+> **[latest VidTSX Studio release](https://github.com/hassancs91/VidTSX-STUDIO/releases/latest)**.
+
 # VidTSX Desktop
 
 A simple Electron desktop app for rendering TSX compositions to video.
